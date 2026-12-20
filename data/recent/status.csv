@@ -1,0 +1,15 @@
+event,n,different,first,last,middle,net,net30,constant,constant_including_pending,versions_30d,start_min,no_early_mag_change
+us6000sasz,4,0,green,green,0,0,0,1,1,5,23.609166666666667,
+us7000s789,4,0,green,green,0,0,0,0,0,5,17.646383333333333,
+us7000s8q0,4,0,green,green,0,0,0,1,1,6,25.237283333333334,
+us6000slss,5,0,green,green,0,0,0,1,1,7,27.456783333333334,
+us6000sri7,4,0,green,green,0,0,0,1,1,5,28.3378,
+us7000srb1,5,1,yellow,orange,1,1,1,1,1,8,26.857966666666666,1
+us6000t7zc,3,0,red,red,0,0,0,0,0,6,75.81493333333333,
+us6000t7zp,8,0,red,red,0,0,0,1,1,11,83.62295,
+us7000t1bu,3,1,orange,yellow,1,-1,-1,1,1,6,114.95975,1
+us6000tjl2,5,1,orange,red,1,1,1,1,1,8,48.91031666666667,1
+us6000tkt2,6,1,yellow,yellow,1,0,1,1,1,10,30.261216666666666,1
+us6000u18k,7,1,red,orange,0,-1,-1,1,0,12,46.11885,1
+us6000u43g,4,0,orange,orange,1,0,0,1,1,6,34.31438333333333,
+us6000uee5,4,0,green,green,0,0,0,1,1,4,21.022883333333333,

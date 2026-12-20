@@ -1,0 +1,7 @@
+event,before,after,severity0,severity1,econ0,econ1,mort0,mort1,econ,mort,tracks_econ,same_mag
+us7000srb1,us7000srb1-1780877073448,us7000srb1-1780881004306,yellow,orange,yellow,orange,yellow,yellow,1,0,1,1
+us7000t1bu,us7000t1bu-1784306617466,us7000t1bu-1784315968662,orange,yellow,orange,yellow,yellow,yellow,1,0,1,1
+us6000tjl2,us6000tjl2-1786373000964,us6000tjl2-1786452203828,orange,red,orange,red,orange,orange,1,0,1,1
+us6000tkt2,us6000tkt2-1786752292845,us6000tkt2-1786761590909,yellow,orange,yellow,orange,yellow,orange,1,1,1,1
+us6000tkt2,us6000tkt2-1786761590909,us6000tkt2-1786831601076,orange,yellow,orange,yellow,orange,yellow,1,1,1,1
+us6000u18k,us6000u18k-1791655525418,us6000u18k-1791835152352,red,orange,red,orange,yellow,yellow,1,0,1,1
