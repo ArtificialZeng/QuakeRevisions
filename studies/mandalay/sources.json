@@ -1,0 +1,20 @@
+{
+  "unicef": {
+    "url": "https://myanmar.un.org/sites/default/files/2025-04/UNICEF%20Myanmar%20Earthquake%20Flash%20Update%20No.2%20-31%20March%202025.pdf.pdf",
+    "page": 2,
+    "sha256": "b5dc3180cdf7035c26394a60f058e5b0340cc457beb59342902b44051cabc92b",
+    "embedded_jpeg_sha256": "67508ad7efd829028798fe02652ef0c9b97b80cf75e513c5486a8131a0d5ec6c"
+  },
+  "unfpa": {
+    "url": "https://www.unfpa.org/sites/default/files/resource-pdf/Myanmar%20Earthquake%20SitRep%201%20%28final%29.pdf",
+    "page": 2,
+    "sha256": "ddad4f9ad3c67a26e6338fbfc48595e060e1f76825df3a21f1d78f21c1e27e69",
+    "embedded_jpeg_sha256": "2f7b8330be85cd63daa4f0fb9e1024ebd75ccecd6b2a2ab1a9e1b11d1d4407fd"
+  },
+  "uclm": {
+    "url": "https://biblioteca.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/ModelosPruebas2425/GEOLOGIA-Y-CIENCIAS-AMBIENTALES.ashx?la=en",
+    "page": 3,
+    "sha256": "6f937bcd09bba3ed409f6ebdab07630db80bd7ba3ed6cca3daaa97764428a56b",
+    "embedded_jpeg_sha256": "e9a28486255f7ab5066c770c12f8fcdb72a56edb830d4b23592635c706bb1ee3"
+  }
+}

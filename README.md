@@ -1,6 +1,44 @@
-# QuakeRevisions · 震后七天，颜色没变的那一页
+# QuakeRevisions · 地震报告在更新中改了什么？
 
-[English](README.en.md) · [19 次分项变化](data/mortality.csv) · [六个版本逐项对照](data/qinghai.csv) · [方法与数据](docs/methods.md) · [离线复算](#亲手复算)
+[English](README.en.md) · [缅甸原件核对](studies/mandalay/) · [概率与时间回放](studies/pager/) · [首周色级研究](#震后七天颜色没变的那一页) · [复算指南](#复核全部研究)
+
+一场地震能留下几十份报告。后来的版本可能修正了时间，转载的地图却还在沿用旧版本。首页颜色没变，下面的死亡人数估计也可能已经跨档。这个项目保留每次更新，让读者能从结论回到当时的文件。
+
+## 研究索引
+
+按公开影响、证据的直接程度和可复核性排序。每行标明能从档案支持到哪一步。各研究有重叠事件，样本数不能相加。
+
+| 排名 | 课题 | 主要发现与增量 | 证据类型 |
+|---:|---|---|---|
+| 1 | [缅甸大地震地图上的六小时时差](studies/mandalay/) | 两份联合国灾情报告转载同一张第 13 版烈度图，大学考试材料采用第 15 版。图头的 UTC 震时均早了六小时，正文或题干的时间基本正确。 | 原件、版本标记与 60 组图像比对 |
+| 2 | [损失估计上升，为什么超过百万美元的概率反而下降？](studies/pager/#reversal) | 早期公式在 990 美元处出现跳变。84 场大震中有 7 场出现 9 次反序。另用同场更新区分新旧版本的算法表现。 | 公式推导与 833 份产品回放 |
+| 3 | [首小时的报告去哪了？](studies/pager/) | 在新版组的 108 场地震中，按外层震时剔除负耗时记录，首小时可见场次从 98 变为 0。 | 对实际更新记录模拟筛选 |
+| 4 | [综合颜色没变，死亡人数估计却变了](#震后七天颜色没变的那一页) | 19 次死亡人数估计跨档中，有 9 次没有改变综合颜色，涉及 8 场地震。 | 452 份首周有色报告 |
+| 5 | [首周改色方向是否稳定？](docs/methods.md) | 2020–2025 年有 17 场净上调、2 场净下调。2026 年前 11 个月上调、下调各 2 场。 | 三个时段的描述性比较 |
+
+### 1　缅甸地图从哪里来
+
+![缅甸地震的 24 条 ShakeMap 和 24 条 PAGER 更新。三角标记后续文件中出现的第 13 和第 15 版地图。](studies/mandalay/timeline.png)
+
+图中橙色表示记录里的震时比目录早约六小时，蓝绿色表示基本一致。ShakeMap 第 17 版有两条更新。上下两行各按自身产品的创建顺序排列，列号不代表同一时刻。
+
+打开[联合国人口基金报告第 2 页](https://www.unfpa.org/sites/default/files/resource-pdf/Myanmar%20Earthquake%20SitRep%201%20%28final%29.pdf#page=2)，左侧正文写当地中午 12:50，右图却印有 00:20:52 UTC。把图脚的处理时间与 [USGS 第 13 版](https://earthquake.usgs.gov/product/shakemap/us7000pn9s/us/1743393840844/download/intensity.pdf) 对照，就能确定这张图的版本。[第 20 版](https://earthquake.usgs.gov/product/shakemap/us7000pn9s/us/1744179371937/download/intensity.pdf) 已显示 06:20:52 UTC。尚无证据表明时差影响了救援或考试评分。
+
+### 2　阿拉斯加地震的两份绿色报告
+
+![历史概率曲线和阿拉斯加相邻两版的输入及概率。](studies/pager/probability.png)
+
+模型金额从 723 美元升到 1,099 美元，经济损失达到百万美元的六个区间概率之和从 34.70% 降至约 0.0056%。[11 组跨界数据](studies/pager/tables/crossings.csv)保留了两次没有反序的结果。这些数字描述模型如何生成报告，不能用来评价实际损失。
+
+### 3　首报时间取决于保留了哪一版
+
+![新版组地震在两种版本选择规则下的耗时分布。](studies/pager/latency.png)
+
+按完整版本顺序回放，首个版本的创建时间中位数为震后约 25 分钟。模拟剔除后，最早留下的版本中位数变为约 24 小时。两次都以同一个目录震时计时。没有证据表明救援机构使用过这条筛选规则。下载仓库后，在浏览器打开 [studies/pager/index.html](studies/pager/index.html)，可逐场切换筛选规则。
+
+## 震后七天，颜色没变的那一页
+
+[19 次分项变化](data/mortality.csv) · [六个版本逐项对照](data/qinghai.csv) · [方法与数据](docs/methods.md)
 
 2021 年 5 月，青海南部发生地震。震后约 24 小时，美国地质调查局的损失评估是橙色。约 96 小时，还是橙色。
 
@@ -80,3 +118,18 @@ python3 verify.py
 ---
 
 数据快照为 2026 年 12 月 20 日 UTC。项目独立整理 USGS 公开档案。取高规则由 USGS 公布，本项目的工作是逐版量化信息差。分项分析来自查看首轮结果后的追问，未经外部预注册或同行评审。
+
+## 复核全部研究
+
+下载并解压仓库，在根目录运行下列命令。前三项离线复算需要 Python 3.10 以上和 IANA 时区数据。最后一项比对三个机构的原页，需要联网取得公开文件、Python 包 Pillow 和 NumPy，并能运行 Poppler 的 `pdfimages`。如已有与清单相符的文件，省略 `--fetch` 即可离线运行。
+
+```sh
+python3 verify.py
+python3 -I -S studies/pager/verify.py
+python3 -I -S studies/pager/regression.py
+python3 studies/mandalay/verify.py studies/mandalay/cache --fetch
+```
+
+[缅甸原件清单](studies/mandalay/sources.json) · [地震档案及 GFZ 署名](studies/pager/README.md) · [数据范围与文件说明](docs/replay.md)
+
+USGS 和 GFZ 提供原始数据。所有筛选试验、解释与排序均由本项目完成。未获机构背书，未经过独立同行评议。
