@@ -1,0 +1,56 @@
+[
+ {
+  "key": "us7000qd1y-1752701571537",
+  "name": "json/event.json",
+  "contentType": "application/json",
+  "lastModified": 1752701570000,
+  "length": 731,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752701571537/json/event.json",
+  "sha256": "zI3/2MFrOAqOwpMZ1kfuaIZvJWu8831K/5ew9fN+ORI="
+ },
+ {
+  "key": "us7000qd1y-1752701571537",
+  "name": "alertecon.png",
+  "contentType": "image/png",
+  "lastModified": 1752701511000,
+  "length": 11964,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752701571537/alertecon.png",
+  "sha256": "4M0NHwzxxKjIx5mL+ncP2T1WGsH1newQ/J0eqG1uhZM="
+ },
+ {
+  "key": "us7000qd1y-1752701571537",
+  "name": "onepager.pdf",
+  "contentType": "application/pdf",
+  "lastModified": 1752701571000,
+  "length": 3672941,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752701571537/onepager.pdf",
+  "sha256": "bgX7H/n09glgFzFFj1g6LiA/5xP6Kk56uFNqNnbTx94="
+ },
+ {
+  "key": "us7000qd1y-1752700224751",
+  "name": "json/event.json",
+  "contentType": "application/json",
+  "lastModified": 1752700223000,
+  "length": 734,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752700224751/json/event.json",
+  "sha256": "IAUcLAS8ZXSlgfaO4aDukDtmXJCuyq8H7cMWD8Jq2ho="
+ },
+ {
+  "key": "us7000qd1y-1752700224751",
+  "name": "alertecon.png",
+  "contentType": "image/png",
+  "lastModified": 1752700168000,
+  "length": 13714,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752700224751/alertecon.png",
+  "sha256": "Gwjb536rAFa38psaePb6h5eIHVv4P1hLuKLamAExtuQ="
+ },
+ {
+  "key": "us7000qd1y-1752700224751",
+  "name": "onepager.pdf",
+  "contentType": "application/pdf",
+  "lastModified": 1752700224000,
+  "length": 3676252,
+  "url": "https://earthquake.usgs.gov/product/losspager/us7000qd1y/us/1752700224751/onepager.pdf",
+  "sha256": "cYMLgLyyuvQKyYJ9+gqSuLuzpVu960Wt7cCGr0LaDCU="
+ }
+]

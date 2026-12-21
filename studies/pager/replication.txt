@@ -1,0 +1,50 @@
+sample history 84 84 84
+sample mid 121 121 120
+sample big 14 14 14
+sample spring 77 15 15
+sample autumn 94 31 31
+history rows, fresh, fails H/1/2 (USD, fatalities), informative 452 452 [(0, 0), (0, 0), (0, 0)] 0
+mid rows, fresh, fails H/1/2 (USD, fatalities), informative 120 120 [(97, 101), (0, 0), (0, 0)] 0
+spring rows, fresh, fails H/1/2 (USD, fatalities), informative 15 15 [(12, 13), (0, 0), (0, 0)] 0
+autumn rows, fresh, fails H/1/2 (USD, fatalities), informative 31 31 [(31, 31), (1, 0), (0, 0)] 1
+ contrast us6000u4ty-1794745777032 794590 0.09555083445600943 1.1102230246251565e-16
+before rows, fresh, fails H/1/2 (USD, fatalities), informative 9 9 [(0, 0), (0, 0), (0, 0)] 0
+after rows, fresh, fails H/1/2 (USD, fatalities), informative 9 1 [(1, 1), (0, 0), (0, 0)] 0
+first_color rows, fresh, fails H/1/2 (USD, fatalities), informative 120 120 [(90, 91), (2, 0), (0, 0)] 2
+ contrast us6000u0xi-1791451396604 191547 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u1wn-1791848338112 743491 0.09555083445600943 1.1102230246251565e-16
+big rows, fresh, fails H/1/2 (USD, fatalities), informative 66 66 [(21, 21), (0, 0), (0, 0)] 0
+target rows, fresh, fails H/1/2 (USD, fatalities), informative 27 19 [(14, 19), (8, 0), (0, 0)] 8
+ contrast us6000t7zq-1782428185750 538832 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u1wn-1791848566521 743491 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u1wn-1791854759844 743491 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u1wn-1791854981820 778220 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u4ty-1792930507442 378207 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u4ty-1792935062088 378207 0.09555083445600943 1.1102230246251565e-16
+ contrast us6000u4ty-1793014349001 378207 0.09555083445600943 1.1102230246251565e-16
+ contrast us7000s2x6-1773800794411 821829 0.09555083445600943 1.1102230246251565e-16
+unique products 833 max residual 2.7755575615628914e-16
+crossing 11 9 7
+rank {'all': 749, 'tied': 216, 'inverted': 420, 'cross': 455, 'cross_inverted': 420, 'forced': 420, 'forced_inverted': 420, 'increasing': 113, 'cross_increasing': 35}
+hist economics, fatal 2.220446049250313e-16 2.220446049250313e-16
+low counts 174 304
+switch count 9 same D and G 7
+new group sizes 266 59 boundary 821829 1097882
+mixed and within [('all', {'all': 1921, 'tied': 1443, 'increasing': 252, 'inverted': 226, 'cross': 729, 'cross_inverted': 108, 'forced': 729, 'forced_inverted': 108, 'cross_tied': 621, 'forced_tied': 621}), ('3.5.2', {'all': 38, 'tied': 38}), ('3.5.4', {'all': 1405, 'tied': 1405, 'cross': 621, 'cross_tied': 621, 'forced': 621, 'forced_tied': 621})]
+bias allmid 95 95 paired median before, after, difference 24.85533333333333 1448.4382833333334 1426.00595 min 6h/12h/24h lost 92 91 29
+survival by horizon [(60, 86, 0), (360, 92, 0), (720, 93, 2), (1440, 94, 13), (10080, 94, 86)]
+bias big 13 13 paired median before, after, difference 27.154600000000002 1448.9166666666667 1425.6480833333335 min 6h/12h/24h lost 13 10 3
+survival by horizon [(60, 12, 0), (360, 13, 0), (720, 13, 3), (1440, 13, 3), (10080, 13, 12)]
+clock first_big 14 Counter({('3.5.4', '2.1', 6.0): 12, ('3.5.2', '2.0b', 0.0): 1, ('3.5.4', '2.1', 7.0): 1}) negative 13 0 zone errors 0 0 GFZ Counter({1: 12, 2: 1}) 2 max embedded diff 6.947
+clock mid 120 Counter({('3.5.4', '2.1', 6.0): 85, ('3.5.4', '2.1', 7.0): 19, ('3.5.2', '2.0b', 0.0): 16}) negative 0 0 zone errors 0 0 GFZ Counter({1: 100, 2: 3, 0: 1}) 1 max embedded diff 4.458
+max SM 1.081
+clock first_allmid 120 Counter({('3.5.4', '2.1', 6.0): 82, ('3.5.2', '2.0b', 0.0): 25, ('3.5.4', '2.1', 7.0): 13}) negative 92 0 zone errors 0 0 GFZ Counter({1: 91, 2: 3, 0: 1}) 1 max embedded diff 4.554
+median minutes -335.306 24.842
+max SM 5.316
+clock color 120 Counter({('3.5.4', '2.1', 6.0): 82, ('3.5.2', '2.0b', 0.0): 25, ('3.5.4', '2.1', 7.0): 13}) negative 92 0 zone errors 0 0 GFZ Counter({1: 91, 2: 3, 0: 1}) 1 max embedded diff 4.554
+clock before 9 Counter({('3.5.2', '2.0b', 0.0): 9}) negative 0 0 zone errors 0 0 GFZ Counter() 0 max embedded diff 3.201
+clock after 9 Counter({('3.5.4', '2.1', 7.0): 6, ('3.5.4', '2.1', 6.0): 3}) negative 0 0 zone errors 0 0 GFZ Counter({1: 9}) 0 max embedded diff 3.201
+clock spring 15 Counter({('3.5.4', '2.1', 6.0): 8, ('3.5.4', '2.1', 7.0): 5, ('3.5.2', '2.0b', 0.0): 2}) negative 0 0 zone errors 1 0 GFZ Counter({1: 13}) 0 max embedded diff 1.47
+clock autumn 31 Counter({('3.5.4', '2.1', 6.0): 20, ('3.5.4', '2.1', 7.0): 11}) negative 0 0 zone errors 1 0 GFZ Counter({1: 26, 2: 4, 0: 1}) 0 max embedded diff 3.878
+all Counter({('allmid', '3.5.4', 6): 439, ('allmid', '3.5.2', 0): 148, ('big', '3.5.4', 6): 108, ('allmid', '3.5.4', 7): 86, ('big', '3.5.4', 7): 5, ('big', '3.5.2', 0): 4})
+verified bytes for 1985 files

@@ -2,3 +2,4 @@
 *.png binary
 *.zip binary
 *.csv text eol=lf
+*.pdf binary
